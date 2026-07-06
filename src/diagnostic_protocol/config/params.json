@@ -1,0 +1,59 @@
+{
+  "_comment": "Diagnostic protocol parameters (paper §4 primary thresholds). All values configurable via --config. Appendix A parameters are in params_appendix.json.",
+
+  "percentiles": [50, 90, 95, 99, 99.9],
+
+  "diff_metric": {
+    "_comment": "Threshold metric for Step0/Step1 admission gate. Paper primary: 'abs' (|Δ| ≥ τ_p). 'rel': relative gap. 'both': admitted only if both criteria satisfied. Override via --diff-metric.",
+    "policy": "abs",
+    "_allowed": ["abs", "rel", "both"]
+  },
+
+  "tau_p": {
+    "_comment": "Minimum abs difference (usec) for a run to be counted in rho_rep. Per-percentile.",
+    "50":   1.0,
+    "90":   2.0,
+    "95":   2.0,
+    "99":   5.0,
+    "99.9": 10.0
+  },
+
+  "tau_rep": {
+    "_comment": "Unified reproducibility-frequency threshold. Used in (1) Step0 U0 admission gate (rho_rep >= tau_rep), (2) Step1 layer-support sign-consistency gate (rho_sign_pa >= tau_rep). Replaces alpha_p and sigma from prior draft.",
+    "value": 0.6
+  },
+
+  "omega_p": {
+    "_comment": "Percentile weights used in C_{m,m'}, Z_{m,m'} aggregation (Step 0) and G_c aggregation (Step 1).",
+    "50":   1.0,
+    "90":   0.5,
+    "95":   0.5,
+    "99":   1.0,
+    "99.9": 0.24
+  },
+
+  "tau_G": {
+    "_comment": "Minimum G_a score for a layer to be considered strong in Step1 layer-support classification. Corresponds to tau_G(theta) in §4.4.3.",
+    "value": 0.5
+  },
+
+  "tau_delta_G": {
+    "_comment": "Minimum gap between rank-1 and rank-2 G_a scores to classify as Single-dominant (vs Split-support). Corresponds to tau_delta_G(theta) in §4.4.3.",
+    "value": 0.2
+  },
+
+  "tau_R": {
+    "_comment": "Minimum per-handle-value intervention response R_c^(v) ≥ tau_R for a setting to be counted as 'meaningful reduction' (used in R_cov_c and R_c* evaluation, Step 3 §4.6.2).",
+    "value": 0.10
+  },
+
+  "tau_delta_R": {
+    "_comment": "Minimum response span ΔR_c = max_v R_c^(v) - min_v R_c^(v) required for the intervention to be considered diagnostically active over the tested sweep (Step 3 §4.6.2).",
+    "value": 0.15
+  },
+
+  "tau_cov": {
+    "_comment": "Minimum reduction coverage R_cov_c required for the 'Supported' label — fraction of handle values v with R_c^(v) ≥ tau_R (Step 3 §4.6.2).",
+    "value": 0.30
+  }
+}

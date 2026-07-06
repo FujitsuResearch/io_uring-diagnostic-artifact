@@ -1,0 +1,59 @@
+# event histogram
+#
+# trigger info: hist:name=block_remote_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:    1004800
+{ lat: ~ 2^4  } hitcount:      34066
+{ lat: ~ 2^5  } hitcount:       2506
+{ lat: ~ 2^6  } hitcount:        138
+{ lat: ~ 2^7  } hitcount:         23
+{ lat: ~ 2^8  } hitcount:         11
+{ lat: ~ 2^9  } hitcount:          1
+{ lat: ~ 2^11 } hitcount:          8
+
+Totals:
+    Hits: 1041553
+    Entries: 8
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=block_remote_linear:keys=lat.buckets=10:vals=hitcount:sort=lat.buckets=10:size=2048 if lat<2000 [active]
+#
+
+{ lat: ~ 0-9 } hitcount:    1015520
+{ lat: ~ 10-19 } hitcount:      24189
+{ lat: ~ 20-29 } hitcount:       1617
+{ lat: ~ 30-39 } hitcount:         99
+{ lat: ~ 40-49 } hitcount:         59
+{ lat: ~ 50-59 } hitcount:         21
+{ lat: ~ 60-69 } hitcount:          5
+{ lat: ~ 70-79 } hitcount:          2
+{ lat: ~ 80-89 } hitcount:          2
+{ lat: ~ 90-99 } hitcount:          8
+{ lat: ~ 100-109 } hitcount:          7
+{ lat: ~ 110-119 } hitcount:          4
+{ lat: ~ 150-159 } hitcount:          1
+{ lat: ~ 170-179 } hitcount:          1
+{ lat: ~ 190-199 } hitcount:          1
+{ lat: ~ 200-209 } hitcount:          3
+{ lat: ~ 210-219 } hitcount:          2
+{ lat: ~ 220-229 } hitcount:          1
+{ lat: ~ 240-249 } hitcount:          1
+{ lat: ~ 250-259 } hitcount:          1
+{ lat: ~ 370-379 } hitcount:          1
+{ lat: ~ 1400-1409 } hitcount:          1
+{ lat: ~ 1450-1459 } hitcount:          1
+{ lat: ~ 1490-1499 } hitcount:          1
+{ lat: ~ 1730-1739 } hitcount:          1
+{ lat: ~ 1750-1759 } hitcount:          1
+{ lat: ~ 1800-1809 } hitcount:          1
+{ lat: ~ 1910-1919 } hitcount:          1
+{ lat: ~ 1990-1999 } hitcount:          1
+
+Totals:
+    Hits: 1041553
+    Entries: 29
+    Dropped: 0

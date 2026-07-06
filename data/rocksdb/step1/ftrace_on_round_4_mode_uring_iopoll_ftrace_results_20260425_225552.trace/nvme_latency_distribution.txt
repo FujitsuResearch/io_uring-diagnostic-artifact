@@ -1,0 +1,64 @@
+# event histogram
+#
+# trigger info: hist:name=nvme_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:     996359
+{ lat: ~ 2^4  } hitcount:      42129
+{ lat: ~ 2^5  } hitcount:       2825
+{ lat: ~ 2^6  } hitcount:        124
+{ lat: ~ 2^7  } hitcount:         11
+{ lat: ~ 2^8  } hitcount:         21
+{ lat: ~ 2^9  } hitcount:         18
+{ lat: ~ 2^11 } hitcount:          8
+
+Totals:
+    Hits: 1041495
+    Entries: 8
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=nvme_linear:keys=lat.buckets=10:vals=hitcount:sort=lat.buckets=10:size=2048 if lat<2000 [active]
+#
+
+{ lat: ~ 0-9 } hitcount:    1005774
+{ lat: ~ 10-19 } hitcount:      33809
+{ lat: ~ 20-29 } hitcount:       1691
+{ lat: ~ 30-39 } hitcount:         97
+{ lat: ~ 40-49 } hitcount:         48
+{ lat: ~ 50-59 } hitcount:         17
+{ lat: ~ 60-69 } hitcount:          1
+{ lat: ~ 70-79 } hitcount:          1
+{ lat: ~ 80-89 } hitcount:          1
+{ lat: ~ 90-99 } hitcount:          2
+{ lat: ~ 100-109 } hitcount:          3
+{ lat: ~ 110-119 } hitcount:          3
+{ lat: ~ 120-129 } hitcount:          1
+{ lat: ~ 130-139 } hitcount:          1
+{ lat: ~ 150-159 } hitcount:          3
+{ lat: ~ 160-169 } hitcount:          2
+{ lat: ~ 170-179 } hitcount:          1
+{ lat: ~ 190-199 } hitcount:          3
+{ lat: ~ 200-209 } hitcount:          3
+{ lat: ~ 210-219 } hitcount:          4
+{ lat: ~ 230-239 } hitcount:          1
+{ lat: ~ 240-249 } hitcount:          1
+{ lat: ~ 250-259 } hitcount:          2
+{ lat: ~ 260-269 } hitcount:         15
+{ lat: ~ 310-319 } hitcount:          2
+{ lat: ~ 320-329 } hitcount:          1
+{ lat: ~ 1280-1289 } hitcount:          1
+{ lat: ~ 1340-1349 } hitcount:          1
+{ lat: ~ 1480-1489 } hitcount:          1
+{ lat: ~ 1730-1739 } hitcount:          1
+{ lat: ~ 1780-1789 } hitcount:          1
+{ lat: ~ 1820-1829 } hitcount:          1
+{ lat: ~ 1930-1939 } hitcount:          1
+{ lat: ~ 1940-1949 } hitcount:          1
+
+Totals:
+    Hits: 1041495
+    Entries: 34
+    Dropped: 0

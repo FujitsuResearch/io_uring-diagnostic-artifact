@@ -1,0 +1,46 @@
+# event histogram
+#
+# trigger info: hist:keys=rq:vals=hitcount:ts0=common_timestamp.usecs:sort=hitcount:size=131072:clock=global [active]
+#
+
+{ rq: 18385734885379147776 } hitcount:          1
+{ rq: 18385734885379147264 } hitcount:          1
+{ rq: 18385734885378654208 } hitcount:          3
+{ rq: 18385734885376899584 } hitcount:          4
+{ rq: 18385734885379146752 } hitcount:          5
+{ rq: 18385734885379146240 } hitcount:          6
+{ rq: 18385734885376899072 } hitcount:          6
+{ rq: 18385734885376898560 } hitcount:         12
+{ rq: 18385734885376898048 } hitcount:         18
+{ rq: 18385734885379145728 } hitcount:         37
+{ rq: 18385734885376897536 } hitcount:         53
+{ rq: 18385734885376897024 } hitcount:        173
+{ rq: 18385734885376896512 } hitcount:        560
+{ rq: 18385734885376896000 } hitcount:        871
+{ rq: 18385734885376895488 } hitcount:       2472
+{ rq: 18385734885376894976 } hitcount:       3566
+{ rq: 18385734885376894464 } hitcount:       4047
+{ rq: 18385734885376893952 } hitcount:       4701
+{ rq: 18385734885376893440 } hitcount:       5573
+{ rq: 18385734885376892928 } hitcount:       8741
+{ rq: 18385734885376892416 } hitcount:      42900
+{ rq: 18385734885376891904 } hitcount:      47371
+{ rq: 18385734885376891392 } hitcount:      48809
+{ rq: 18385734885376890880 } hitcount:      49436
+{ rq: 18385734885376890368 } hitcount:      49843
+{ rq: 18385734885376889856 } hitcount:      50325
+{ rq: 18385734885376889344 } hitcount:      50628
+{ rq: 18385734885376888832 } hitcount:      53449
+{ rq: 18385734885376888320 } hitcount:      82699
+{ rq: 18385734885376887808 } hitcount:      83928
+{ rq: 18385734885376887296 } hitcount:      84100
+{ rq: 18385734885376886784 } hitcount:      84602
+{ rq: 18385734885376886272 } hitcount:      84761
+{ rq: 18385734885376885760 } hitcount:      85066
+{ rq: 18385734885376885248 } hitcount:      85663
+{ rq: 18385734885376884736 } hitcount:      86676
+
+Totals:
+    Hits: 1101106
+    Entries: 36
+    Dropped: 0

@@ -1,0 +1,50 @@
+[warn] no-progress detected (count=1, outstanding=3, budget_us=29, elapsed_ns=29900)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=23, elapsed_ns=23088)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=25, elapsed_ns=25357)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=55, elapsed_ns=55992)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=19, elapsed_ns=19764)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=52, elapsed_ns=52586)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=53, elapsed_ns=53348)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=9, elapsed_ns=9677)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=53, elapsed_ns=53169)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=16, elapsed_ns=16517)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=21, elapsed_ns=21162)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=READ] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=4 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 8 buffers registered (0.0 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=4.814771 sec throughput=893.29 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   13.08
+  Min:       4.57
+  p50:       12.80
+  p90:       16.50
+  p95:       17.83
+  p99:       21.34
+  p99.9:     113.34
+  Max:       449.52
+
+=== Latency Histogram ===
+  <10us:      136901 (12.4%)
+  <50us:      961559 (87.3%)
+  <100us:       1126 (0.1%)
+  <200us:       1427 (0.1%)
+  <500us:         43 (0.0%)
+  <1ms:            0 (0.0%)
+  <2ms:            0 (0.0%)
+  <5ms:            0 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

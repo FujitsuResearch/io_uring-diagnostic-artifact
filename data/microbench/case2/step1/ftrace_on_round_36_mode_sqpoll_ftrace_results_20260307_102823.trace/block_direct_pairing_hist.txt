@@ -1,0 +1,10 @@
+# event histogram
+#
+# trigger info: hist:keys=rq:vals=hitcount:lat=common_timestamp.usecs-$ts0:sort=hitcount:size=131072:clock=global:onmatch(kprobes.blk_mq_start_request).block_latency_direct(rq,$lat) [active]
+#
+
+
+Totals:
+    Hits: 0
+    Entries: 0
+    Dropped: 0

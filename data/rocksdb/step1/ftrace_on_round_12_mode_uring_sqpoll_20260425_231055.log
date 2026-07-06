@@ -1,0 +1,32 @@
+============================================================
+  Phase 2 Batch Sweep
+============================================================
+  systems           : uring_sqpoll
+  batch_sizes       : 16
+  threads           : 8
+  value_sizes       : 16384B
+  batches/thread    : 2000
+  repeats           : 1
+  total runs        : 1
+  shuffle           : yes (seed=13964)
+  affinity          : yes (base_cpu=1)
+  output            : results/rocksdb_wal_ftrace_bs16_th8_vs16k/ftrace_on_round_12_mode_uring_sqpoll_20260425_231055.csv
+  dry_run           : no
+
+  Fixed options     : sync=true (per batch), wal_bytes_per_sync=0,
+                      manual_wal_flush=false,
+                      disable_auto_compactions=true,
+                      write_buffer_size=4GB (prevents memtable flush)
+  WAL config        : db_path=/mnt/tmpfs_rocksdb/rocksdb_db_uring_sqpoll_r12, wal_dir=/mnt/rocksdb_wal/wal
+============================================================
+
+[  1/1] mode=uring_sqpoll         batch=16 threads= 8 value_size= 16384B repeat=1/1  ... OK  puts/s=9460  batches/s=591  p50=12907.0μs p90=16117.0μs p95=16541.0μs p99=21627.2μs p999=106691.7μs
+
+============================================================
+  Summary
+============================================================
+  Total runs : 1
+  Passed     : 1
+  Failed     : 0
+  Output     : results/rocksdb_wal_ftrace_bs16_th8_vs16k/ftrace_on_round_12_mode_uring_sqpoll_20260425_231055.csv
+============================================================

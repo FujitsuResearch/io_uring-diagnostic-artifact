@@ -1,0 +1,42 @@
+[warn] no-progress detected (count=1, outstanding=31, budget_us=13, elapsed_ns=13673)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=21, elapsed_ns=21816)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=60, elapsed_ns=60870)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=63, elapsed_ns=63067)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=7, elapsed_ns=7743)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=13, elapsed_ns=13252)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=13, elapsed_ns=13723)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=READ] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=32 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 64 buffers registered (0.2 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=3.011829 sec throughput=1428.04 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   84.75
+  Min:       4.62
+  p50:       81.80
+  p90:       138.65
+  p95:       152.55
+  p99:       212.47
+  p99.9:     414.35
+  Max:       1186.19
+
+=== Latency Histogram ===
+  <10us:       19067 (1.7%)
+  <50us:      226332 (20.6%)
+  <100us:     489951 (44.5%)
+  <200us:     352397 (32.0%)
+  <500us:      12913 (1.2%)
+  <1ms:          370 (0.0%)
+  <2ms:           26 (0.0%)
+  <5ms:            0 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

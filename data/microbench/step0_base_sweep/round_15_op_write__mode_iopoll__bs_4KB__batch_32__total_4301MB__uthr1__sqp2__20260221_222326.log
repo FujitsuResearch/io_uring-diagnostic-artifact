@@ -1,0 +1,32 @@
+[warn] no-progress detected (count=1, outstanding=31, budget_us=56, elapsed_ns=56373)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=56, elapsed_ns=56995)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=WRITE] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=32 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 64 buffers registered (0.2 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=1.552745 sec throughput=2769.93 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   41.05
+  Min:       5.86
+  p50:       32.45
+  p90:       73.19
+  p95:       85.55
+  p99:       115.19
+  p99.9:     266.27
+  Max:       4492.72
+
+=== Latency Histogram ===
+  <10us:        5226 (0.5%)
+  <50us:      799679 (72.6%)
+  <100us:     272553 (24.8%)
+  <200us:      21423 (1.9%)
+  <500us:       1841 (0.2%)
+  <1ms:          163 (0.0%)
+  <2ms:           74 (0.0%)
+  <5ms:           97 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

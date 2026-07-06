@@ -1,0 +1,46 @@
+[warn] no-progress detected (count=1, outstanding=1, budget_us=67, elapsed_ns=67422)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=99, elapsed_ns=99274)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=149, elapsed_ns=149977)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=23, elapsed_ns=23805)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=6, elapsed_ns=6554)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=8, elapsed_ns=8975)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=20, elapsed_ns=20804)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=15, elapsed_ns=15070)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=48, elapsed_ns=48721)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=READ] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=1 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 2 buffers registered (0.0 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=6.326880 sec throughput=679.80 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   5.70
+  Min:       4.60
+  p50:       5.21
+  p90:       7.04
+  p95:       7.37
+  p99:       8.38
+  p99.9:     71.60
+  Max:       371.34
+
+=== Latency Histogram ===
+  <10us:      1097785 (99.7%)
+  <50us:        2111 (0.2%)
+  <100us:        459 (0.0%)
+  <200us:        666 (0.1%)
+  <500us:         35 (0.0%)
+  <1ms:            0 (0.0%)
+  <2ms:            0 (0.0%)
+  <5ms:            0 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

@@ -1,0 +1,183 @@
+# event histogram
+#
+# trigger info: hist:name=nvme_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^4  } hitcount:         13
+{ lat: ~ 2^5  } hitcount:     245639
+{ lat: ~ 2^6  } hitcount:      61327
+{ lat: ~ 2^7  } hitcount:     102921
+{ lat: ~ 2^8  } hitcount:     232987
+{ lat: ~ 2^9  } hitcount:     345717
+{ lat: ~ 2^10 } hitcount:     111886
+{ lat: ~ 2^11 } hitcount:        811
+
+Totals:
+    Hits: 1101301
+    Entries: 8
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=nvme_linear:keys=lat.buckets=10:vals=hitcount:sort=lat.buckets=10:size=2048 if lat<2000 [active]
+#
+
+{ lat: ~ 10-19 } hitcount:         38
+{ lat: ~ 20-29 } hitcount:     225761
+{ lat: ~ 30-39 } hitcount:      42480
+{ lat: ~ 40-49 } hitcount:      14836
+{ lat: ~ 50-59 } hitcount:      13187
+{ lat: ~ 60-69 } hitcount:      23925
+{ lat: ~ 70-79 } hitcount:      22440
+{ lat: ~ 80-89 } hitcount:      15321
+{ lat: ~ 90-99 } hitcount:      15038
+{ lat: ~ 100-109 } hitcount:      14118
+{ lat: ~ 110-119 } hitcount:      12239
+{ lat: ~ 120-129 } hitcount:      11804
+{ lat: ~ 130-139 } hitcount:      15274
+{ lat: ~ 140-149 } hitcount:      15987
+{ lat: ~ 150-159 } hitcount:      16583
+{ lat: ~ 160-169 } hitcount:      20419
+{ lat: ~ 170-179 } hitcount:      23678
+{ lat: ~ 180-189 } hitcount:      20798
+{ lat: ~ 190-199 } hitcount:      19533
+{ lat: ~ 200-209 } hitcount:      19582
+{ lat: ~ 210-219 } hitcount:      18717
+{ lat: ~ 220-229 } hitcount:      16784
+{ lat: ~ 230-239 } hitcount:      16584
+{ lat: ~ 240-249 } hitcount:      16739
+{ lat: ~ 250-259 } hitcount:      15792
+{ lat: ~ 260-269 } hitcount:      16618
+{ lat: ~ 270-279 } hitcount:      18252
+{ lat: ~ 280-289 } hitcount:      17551
+{ lat: ~ 290-299 } hitcount:      16305
+{ lat: ~ 300-309 } hitcount:      16627
+{ lat: ~ 310-319 } hitcount:      17262
+{ lat: ~ 320-329 } hitcount:      15876
+{ lat: ~ 330-339 } hitcount:      15007
+{ lat: ~ 340-349 } hitcount:      15561
+{ lat: ~ 350-359 } hitcount:      15222
+{ lat: ~ 360-369 } hitcount:      14196
+{ lat: ~ 370-379 } hitcount:      14294
+{ lat: ~ 380-389 } hitcount:      14465
+{ lat: ~ 390-399 } hitcount:      13523
+{ lat: ~ 400-409 } hitcount:      12565
+{ lat: ~ 410-419 } hitcount:      13010
+{ lat: ~ 420-429 } hitcount:      12533
+{ lat: ~ 430-439 } hitcount:      11180
+{ lat: ~ 440-449 } hitcount:      11121
+{ lat: ~ 450-459 } hitcount:      11136
+{ lat: ~ 460-469 } hitcount:      10249
+{ lat: ~ 470-479 } hitcount:       9469
+{ lat: ~ 480-489 } hitcount:       9540
+{ lat: ~ 490-499 } hitcount:       8941
+{ lat: ~ 500-509 } hitcount:       8032
+{ lat: ~ 510-519 } hitcount:       7930
+{ lat: ~ 520-529 } hitcount:       7860
+{ lat: ~ 530-539 } hitcount:       7075
+{ lat: ~ 540-549 } hitcount:       6423
+{ lat: ~ 550-559 } hitcount:       6383
+{ lat: ~ 560-569 } hitcount:       6181
+{ lat: ~ 570-579 } hitcount:       5464
+{ lat: ~ 580-589 } hitcount:       5171
+{ lat: ~ 590-599 } hitcount:       5042
+{ lat: ~ 600-609 } hitcount:       4463
+{ lat: ~ 610-619 } hitcount:       4019
+{ lat: ~ 620-629 } hitcount:       4028
+{ lat: ~ 630-639 } hitcount:       3788
+{ lat: ~ 640-649 } hitcount:       3281
+{ lat: ~ 650-659 } hitcount:       3030
+{ lat: ~ 660-669 } hitcount:       3133
+{ lat: ~ 670-679 } hitcount:       2818
+{ lat: ~ 680-689 } hitcount:       2425
+{ lat: ~ 690-699 } hitcount:       2276
+{ lat: ~ 700-709 } hitcount:       2237
+{ lat: ~ 710-719 } hitcount:       1780
+{ lat: ~ 720-729 } hitcount:       1802
+{ lat: ~ 730-739 } hitcount:       1724
+{ lat: ~ 740-749 } hitcount:       1474
+{ lat: ~ 750-759 } hitcount:       1428
+{ lat: ~ 760-769 } hitcount:       1299
+{ lat: ~ 770-779 } hitcount:       1206
+{ lat: ~ 780-789 } hitcount:       1015
+{ lat: ~ 790-799 } hitcount:        955
+{ lat: ~ 800-809 } hitcount:        923
+{ lat: ~ 810-819 } hitcount:        835
+{ lat: ~ 820-829 } hitcount:        733
+{ lat: ~ 830-839 } hitcount:        658
+{ lat: ~ 840-849 } hitcount:        637
+{ lat: ~ 850-859 } hitcount:        549
+{ lat: ~ 860-869 } hitcount:        477
+{ lat: ~ 870-879 } hitcount:        473
+{ lat: ~ 880-889 } hitcount:        425
+{ lat: ~ 890-899 } hitcount:        344
+{ lat: ~ 900-909 } hitcount:        337
+{ lat: ~ 910-919 } hitcount:        321
+{ lat: ~ 920-929 } hitcount:        271
+{ lat: ~ 930-939 } hitcount:        269
+{ lat: ~ 940-949 } hitcount:        227
+{ lat: ~ 950-959 } hitcount:        206
+{ lat: ~ 960-969 } hitcount:        186
+{ lat: ~ 970-979 } hitcount:        166
+{ lat: ~ 980-989 } hitcount:        140
+{ lat: ~ 990-999 } hitcount:        141
+{ lat: ~ 1000-1009 } hitcount:        109
+{ lat: ~ 1010-1019 } hitcount:        115
+{ lat: ~ 1020-1029 } hitcount:         79
+{ lat: ~ 1030-1039 } hitcount:         89
+{ lat: ~ 1040-1049 } hitcount:         72
+{ lat: ~ 1050-1059 } hitcount:         73
+{ lat: ~ 1060-1069 } hitcount:         59
+{ lat: ~ 1070-1079 } hitcount:         56
+{ lat: ~ 1080-1089 } hitcount:         50
+{ lat: ~ 1090-1099 } hitcount:         44
+{ lat: ~ 1100-1109 } hitcount:         35
+{ lat: ~ 1110-1119 } hitcount:         37
+{ lat: ~ 1120-1129 } hitcount:         33
+{ lat: ~ 1130-1139 } hitcount:         25
+{ lat: ~ 1140-1149 } hitcount:         24
+{ lat: ~ 1150-1159 } hitcount:         23
+{ lat: ~ 1160-1169 } hitcount:         12
+{ lat: ~ 1170-1179 } hitcount:         13
+{ lat: ~ 1180-1189 } hitcount:         13
+{ lat: ~ 1190-1199 } hitcount:         13
+{ lat: ~ 1200-1209 } hitcount:         17
+{ lat: ~ 1210-1219 } hitcount:          5
+{ lat: ~ 1220-1229 } hitcount:          8
+{ lat: ~ 1230-1239 } hitcount:          6
+{ lat: ~ 1240-1249 } hitcount:          7
+{ lat: ~ 1250-1259 } hitcount:          6
+{ lat: ~ 1260-1269 } hitcount:          4
+{ lat: ~ 1270-1279 } hitcount:          3
+{ lat: ~ 1280-1289 } hitcount:          3
+{ lat: ~ 1300-1309 } hitcount:          5
+{ lat: ~ 1310-1319 } hitcount:          2
+{ lat: ~ 1320-1329 } hitcount:          1
+{ lat: ~ 1330-1339 } hitcount:          7
+{ lat: ~ 1340-1349 } hitcount:          5
+{ lat: ~ 1350-1359 } hitcount:          2
+{ lat: ~ 1360-1369 } hitcount:          2
+{ lat: ~ 1370-1379 } hitcount:          2
+{ lat: ~ 1390-1399 } hitcount:          2
+{ lat: ~ 1410-1419 } hitcount:          1
+{ lat: ~ 1420-1429 } hitcount:          2
+{ lat: ~ 1460-1469 } hitcount:          1
+{ lat: ~ 1470-1479 } hitcount:          1
+{ lat: ~ 1530-1539 } hitcount:          1
+{ lat: ~ 1560-1569 } hitcount:          1
+{ lat: ~ 1660-1669 } hitcount:          1
+{ lat: ~ 1680-1689 } hitcount:          1
+{ lat: ~ 1700-1709 } hitcount:          1
+{ lat: ~ 1750-1759 } hitcount:          1
+{ lat: ~ 1830-1839 } hitcount:          3
+{ lat: ~ 1840-1849 } hitcount:          1
+{ lat: ~ 1930-1939 } hitcount:          1
+{ lat: ~ 1950-1959 } hitcount:          2
+{ lat: ~ 1960-1969 } hitcount:          1
+{ lat: ~ 1980-1989 } hitcount:          1
+
+Totals:
+    Hits: 1101301
+    Entries: 153
+    Dropped: 0

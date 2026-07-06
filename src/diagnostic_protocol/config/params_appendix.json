@@ -1,0 +1,54 @@
+{
+  "_comment": "Appendix A parameters for the diagnostic protocol. Loaded automatically alongside params.json. Controls uncertainty-aware τ_p estimation (Appendix A.1.4) and null-permutation threshold calibration (Appendix A.2.3). Defaults are sufficient for standard use; modify only for sensitivity analysis.",
+
+  "tau_policy": {
+    "_comment": "τ_p estimation policy for Step0 admission gate (Appendix A.1.4). 'fixed': use tau_p as-is. 'uncertainty_aware': τ_p^{eff} = max(τ_base, b_p, τ_res). 'compare': run both and output comparison summary. Override via --tau-policy.",
+    "policy": "uncertainty_aware",
+    "_allowed": ["fixed", "uncertainty_aware", "compare"]
+  },
+
+  "tau_resolution_floor": {
+    "_comment": "Per-percentile measurement-resolution / rounding floor (τ_p^{res} in Appendix A.1.4). Prevents sub-resolution differences from being admitted. Set to 0 to disable.",
+    "50":   0.0,
+    "90":   0.0,
+    "95":   0.0,
+    "99":   0.0,
+    "99.9": 0.0
+  },
+
+  "tau_pooled_grouping": {
+    "_comment": "Grouping unit for pooled baseline estimation (Appendix A.1.4). 'op_pct': pool within same (op, pct) — recommended. 'global': pool across all thetas per pct.",
+    "policy": "op_pct",
+    "_allowed": ["op_pct", "global"]
+  },
+
+  "phi_null_B": {
+    "_comment": "Number of null permutation replicates for τ_Φ and τ_ΔΦ threshold calibration (Appendix A.2.3). Set to 0 to disable null calibration (falls back to phi_floor/delta_floor).",
+    "value": 1000
+  },
+
+  "phi_null_quantile_beta": {
+    "_comment": "Upper quantile of the null Φ_max distribution used to set τ_Φ(θ). Q_{1-β} with β=0.95 means 5% FPR.",
+    "value": 0.95
+  },
+
+  "delta_null_quantile_beta_delta": {
+    "_comment": "Upper quantile of the null ΔΦ distribution used to set τ_ΔΦ(θ).",
+    "value": 0.90
+  },
+
+  "phi_floor": {
+    "_comment": "Practical lower bound for τ_Φ regardless of null calibration result. τ_Φ = max(phi_floor, null_quantile).",
+    "value": 0.0
+  },
+
+  "delta_floor": {
+    "_comment": "Practical lower bound for τ_ΔΦ regardless of null calibration result.",
+    "value": 0.0
+  },
+
+  "phi_random_seed": {
+    "_comment": "Random seed for null permutation and bootstrap reproducibility. null = no fixed seed (non-deterministic). Set an integer for fully reproducible runs.",
+    "value": null
+  }
+}

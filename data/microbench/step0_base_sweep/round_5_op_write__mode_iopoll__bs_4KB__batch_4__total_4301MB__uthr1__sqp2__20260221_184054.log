@@ -1,0 +1,46 @@
+[warn] no-progress detected (count=1, outstanding=3, budget_us=318, elapsed_ns=318955)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=4, budget_us=304, elapsed_ns=304483)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=49, elapsed_ns=49277)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=50, elapsed_ns=50700)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=18, elapsed_ns=18139)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=14, elapsed_ns=14175)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=13, elapsed_ns=13910)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=12, elapsed_ns=12726)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=3, budget_us=32, elapsed_ns=32895)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=WRITE] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=4 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 8 buffers registered (0.0 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=3.189637 sec throughput=1348.43 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   8.65
+  Min:       5.52
+  p50:       6.69
+  p90:       13.33
+  p95:       19.39
+  p99:       28.16
+  p99.9:     80.20
+  Max:       2003.96
+
+=== Latency Histogram ===
+  <10us:      942669 (85.6%)
+  <50us:      152976 (13.9%)
+  <100us:       4721 (0.4%)
+  <200us:        635 (0.1%)
+  <500us:          8 (0.0%)
+  <1ms:            2 (0.0%)
+  <2ms:           27 (0.0%)
+  <5ms:           18 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

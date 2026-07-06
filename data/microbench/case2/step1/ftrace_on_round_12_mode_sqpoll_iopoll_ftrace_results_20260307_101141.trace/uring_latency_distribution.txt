@@ -1,0 +1,104 @@
+# event histogram
+#
+# trigger info: hist:name=uring_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:         20
+{ lat: ~ 2^4  } hitcount:       1175
+{ lat: ~ 2^5  } hitcount:     717989
+{ lat: ~ 2^6  } hitcount:     380902
+{ lat: ~ 2^7  } hitcount:        931
+{ lat: ~ 2^8  } hitcount:         39
+
+Totals:
+    Hits: 1101056
+    Entries: 6
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=uring_linear:keys=lat.buckets=2:vals=hitcount:sort=lat.buckets=2:size=2048 if lat<500 [active]
+#
+
+{ lat: ~ 6-7 } hitcount:          3
+{ lat: ~ 8-9 } hitcount:         35
+{ lat: ~ 10-11 } hitcount:         60
+{ lat: ~ 12-13 } hitcount:        126
+{ lat: ~ 14-15 } hitcount:        669
+{ lat: ~ 16-17 } hitcount:        560
+{ lat: ~ 18-19 } hitcount:       1218
+{ lat: ~ 20-21 } hitcount:       3191
+{ lat: ~ 22-23 } hitcount:      14180
+{ lat: ~ 24-25 } hitcount:      23769
+{ lat: ~ 26-27 } hitcount:     296840
+{ lat: ~ 28-29 } hitcount:     291583
+{ lat: ~ 30-31 } hitcount:      64753
+{ lat: ~ 32-33 } hitcount:      46681
+{ lat: ~ 34-35 } hitcount:      71868
+{ lat: ~ 36-37 } hitcount:     126220
+{ lat: ~ 38-39 } hitcount:      73532
+{ lat: ~ 40-41 } hitcount:      28308
+{ lat: ~ 42-43 } hitcount:      19543
+{ lat: ~ 44-45 } hitcount:      15658
+{ lat: ~ 46-47 } hitcount:       7261
+{ lat: ~ 48-49 } hitcount:       3620
+{ lat: ~ 50-51 } hitcount:       2848
+{ lat: ~ 52-53 } hitcount:       2619
+{ lat: ~ 54-55 } hitcount:       2175
+{ lat: ~ 56-57 } hitcount:       1354
+{ lat: ~ 58-59 } hitcount:        683
+{ lat: ~ 60-61 } hitcount:        398
+{ lat: ~ 62-63 } hitcount:        247
+{ lat: ~ 64-65 } hitcount:        159
+{ lat: ~ 66-67 } hitcount:        124
+{ lat: ~ 68-69 } hitcount:        150
+{ lat: ~ 70-71 } hitcount:         94
+{ lat: ~ 72-73 } hitcount:         71
+{ lat: ~ 74-75 } hitcount:         48
+{ lat: ~ 76-77 } hitcount:         38
+{ lat: ~ 78-79 } hitcount:         51
+{ lat: ~ 80-81 } hitcount:         36
+{ lat: ~ 82-83 } hitcount:         35
+{ lat: ~ 84-85 } hitcount:         29
+{ lat: ~ 86-87 } hitcount:         23
+{ lat: ~ 88-89 } hitcount:          8
+{ lat: ~ 90-91 } hitcount:         26
+{ lat: ~ 92-93 } hitcount:          7
+{ lat: ~ 94-95 } hitcount:          8
+{ lat: ~ 96-97 } hitcount:          7
+{ lat: ~ 98-99 } hitcount:         11
+{ lat: ~ 100-101 } hitcount:         14
+{ lat: ~ 102-103 } hitcount:          7
+{ lat: ~ 104-105 } hitcount:          8
+{ lat: ~ 106-107 } hitcount:         12
+{ lat: ~ 108-109 } hitcount:          3
+{ lat: ~ 110-111 } hitcount:          4
+{ lat: ~ 112-113 } hitcount:          5
+{ lat: ~ 114-115 } hitcount:          2
+{ lat: ~ 116-117 } hitcount:          4
+{ lat: ~ 118-119 } hitcount:          4
+{ lat: ~ 120-121 } hitcount:          1
+{ lat: ~ 122-123 } hitcount:         13
+{ lat: ~ 124-125 } hitcount:          5
+{ lat: ~ 126-127 } hitcount:          6
+{ lat: ~ 128-129 } hitcount:          7
+{ lat: ~ 130-131 } hitcount:          1
+{ lat: ~ 132-133 } hitcount:          1
+{ lat: ~ 134-135 } hitcount:          2
+{ lat: ~ 136-137 } hitcount:          2
+{ lat: ~ 138-139 } hitcount:          5
+{ lat: ~ 142-143 } hitcount:          3
+{ lat: ~ 144-145 } hitcount:          3
+{ lat: ~ 148-149 } hitcount:          4
+{ lat: ~ 150-151 } hitcount:          1
+{ lat: ~ 172-173 } hitcount:          1
+{ lat: ~ 174-175 } hitcount:          3
+{ lat: ~ 178-179 } hitcount:          3
+{ lat: ~ 180-181 } hitcount:          4
+{ lat: ~ 192-193 } hitcount:          1
+
+Totals:
+    Hits: 1101056
+    Entries: 76
+    Dropped: 0

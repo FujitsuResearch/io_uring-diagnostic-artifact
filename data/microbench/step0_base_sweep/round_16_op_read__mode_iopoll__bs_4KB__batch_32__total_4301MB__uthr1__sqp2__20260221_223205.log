@@ -1,0 +1,44 @@
+[warn] no-progress detected (count=1, outstanding=31, budget_us=65, elapsed_ns=65664)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=60, elapsed_ns=60436)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=9, elapsed_ns=9428)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=21, elapsed_ns=21288)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=63, elapsed_ns=63694)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=15, elapsed_ns=15703)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=6, elapsed_ns=6395)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=31, budget_us=21, elapsed_ns=21106)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=READ] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=32 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 64 buffers registered (0.2 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=2.971266 sec throughput=1447.53 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   83.60
+  Min:       4.72
+  p50:       81.18
+  p90:       137.71
+  p95:       150.68
+  p99:       192.81
+  p99.9:     381.10
+  Max:       1081.81
+
+=== Latency Histogram ===
+  <10us:       20190 (1.8%)
+  <50us:      231633 (21.0%)
+  <100us:     489283 (44.4%)
+  <200us:     349819 (31.8%)
+  <500us:       9877 (0.9%)
+  <1ms:          242 (0.0%)
+  <2ms:           12 (0.0%)
+  <5ms:            0 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

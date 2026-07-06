@@ -1,0 +1,47 @@
+# event histogram
+#
+# trigger info: hist:keys=rq:vals=hitcount:ts0=common_timestamp.usecs:sort=hitcount:size=131072:clock=global [active]
+#
+
+{ rq: 18385734885379147264 } hitcount:          1
+{ rq: 18385734885379147776 } hitcount:          1
+{ rq: 18385734885378654208 } hitcount:          3
+{ rq: 18385734885379146752 } hitcount:          5
+{ rq: 18385734885379146240 } hitcount:          6
+{ rq: 18385734885376211968 } hitcount:         26
+{ rq: 18385734885379145728 } hitcount:         37
+{ rq: 18385734885376211456 } hitcount:         99
+{ rq: 18385734885376210944 } hitcount:        223
+{ rq: 18385734885376210432 } hitcount:        381
+{ rq: 18385734885376209920 } hitcount:        638
+{ rq: 18385734885376209408 } hitcount:       1010
+{ rq: 18385734885376208896 } hitcount:       1309
+{ rq: 18385734885376208384 } hitcount:       1636
+{ rq: 18385734885376207872 } hitcount:       1875
+{ rq: 18385734885376207360 } hitcount:       2152
+{ rq: 18385734885376206848 } hitcount:       2281
+{ rq: 18385734885376206336 } hitcount:       2562
+{ rq: 18385734885376204800 } hitcount:       2699
+{ rq: 18385734885376205824 } hitcount:       2700
+{ rq: 18385734885376205312 } hitcount:       2704
+{ rq: 18385734885376204288 } hitcount:      67249
+{ rq: 18385734885376203264 } hitcount:      67306
+{ rq: 18385734885376202752 } hitcount:      67337
+{ rq: 18385734885376203776 } hitcount:      67351
+{ rq: 18385734885376199680 } hitcount:      67359
+{ rq: 18385734885376199168 } hitcount:      67375
+{ rq: 18385734885376201216 } hitcount:      67388
+{ rq: 18385734885376200192 } hitcount:      67397
+{ rq: 18385734885376201728 } hitcount:      67399
+{ rq: 18385734885376202240 } hitcount:      67420
+{ rq: 18385734885376198144 } hitcount:      67480
+{ rq: 18385734885376200704 } hitcount:      67483
+{ rq: 18385734885376198656 } hitcount:      67505
+{ rq: 18385734885376197632 } hitcount:      67538
+{ rq: 18385734885376196608 } hitcount:      67583
+{ rq: 18385734885376197120 } hitcount:      67591
+
+Totals:
+    Hits: 1101109
+    Entries: 37
+    Dropped: 0

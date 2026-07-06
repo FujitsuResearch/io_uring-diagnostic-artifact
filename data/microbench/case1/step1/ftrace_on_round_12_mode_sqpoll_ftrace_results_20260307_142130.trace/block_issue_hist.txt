@@ -1,0 +1,86 @@
+# event histogram
+#
+# trigger info: hist:keys=rq:vals=hitcount:ts0=common_timestamp.usecs:sort=hitcount:size=131072:clock=global [active]
+#
+
+{ rq: 18385735707629227008 } hitcount:          1
+{ rq: 18385735707622018048 } hitcount:          1
+{ rq: 18385735707622018560 } hitcount:          1
+{ rq: 18385736532347882496 } hitcount:          1
+{ rq: 18385736532359613440 } hitcount:          1
+{ rq: 18385735707622020608 } hitcount:          1
+{ rq: 18385735707629228544 } hitcount:          1
+{ rq: 18385735707622019072 } hitcount:          1
+{ rq: 18385735707629228032 } hitcount:          1
+{ rq: 18385735707629231616 } hitcount:          1
+{ rq: 18385735707622022144 } hitcount:          1
+{ rq: 18385735707629227520 } hitcount:          1
+{ rq: 18385735707629230592 } hitcount:          1
+{ rq: 18385735707627159552 } hitcount:          1
+{ rq: 18385735707629231104 } hitcount:          1
+{ rq: 18385735707629229568 } hitcount:          1
+{ rq: 18385735707629230080 } hitcount:          1
+{ rq: 18385735707622020096 } hitcount:          1
+{ rq: 18385735707625652224 } hitcount:          1
+{ rq: 18385735707622019584 } hitcount:          1
+{ rq: 18385734885411782656 } hitcount:          1
+{ rq: 18385735707625653248 } hitcount:          1
+{ rq: 18385735707629232128 } hitcount:          1
+{ rq: 18385736532347879424 } hitcount:          1
+{ rq: 18385735707622022656 } hitcount:          1
+{ rq: 18385737356853346304 } hitcount:          1
+{ rq: 18385735707625653760 } hitcount:          1
+{ rq: 18385736532359610880 } hitcount:          1
+{ rq: 18385734885411784192 } hitcount:          1
+{ rq: 18385735707625652736 } hitcount:          1
+{ rq: 18385735707627160064 } hitcount:          1
+{ rq: 18385736532347879936 } hitcount:          1
+{ rq: 18385737356873564160 } hitcount:          1
+{ rq: 18385736532359611392 } hitcount:          1
+{ rq: 18385734885411783168 } hitcount:          1
+{ rq: 18385735707622021632 } hitcount:          1
+{ rq: 18385735707622021120 } hitcount:          1
+{ rq: 18385736532347880448 } hitcount:          1
+{ rq: 18385735707622016512 } hitcount:          1
+{ rq: 18385736532359611904 } hitcount:          1
+{ rq: 18385737356845352448 } hitcount:          1
+{ rq: 18385735707629229056 } hitcount:          1
+{ rq: 18385736532347880960 } hitcount:          1
+{ rq: 18385735707622017024 } hitcount:          1
+{ rq: 18385736532359612416 } hitcount:          1
+{ rq: 18385737356845352960 } hitcount:          1
+{ rq: 18385734885411783680 } hitcount:          1
+{ rq: 18385736532347881472 } hitcount:          1
+{ rq: 18385735707622017536 } hitcount:          1
+{ rq: 18385736532359612928 } hitcount:          1
+{ rq: 18385736532369637376 } hitcount:          1
+{ rq: 18385736532347881984 } hitcount:          1
+{ rq: 18385735707629226496 } hitcount:          2
+{ rq: 18385735707629225984 } hitcount:          2
+{ rq: 18385735707629225472 } hitcount:          2
+{ rq: 18385735707629224960 } hitcount:          2
+{ rq: 18385735707622016000 } hitcount:          2
+{ rq: 18385735707622015488 } hitcount:          3
+{ rq: 18385735707622014976 } hitcount:          4
+{ rq: 18385736532351979008 } hitcount:          4
+{ rq: 18385736532351978496 } hitcount:          4
+{ rq: 18385735707629224448 } hitcount:          4
+{ rq: 18385736532359610368 } hitcount:          5
+{ rq: 18385737356845351936 } hitcount:          5
+{ rq: 18385737356845351424 } hitcount:          6
+{ rq: 18385736532351977984 } hitcount:         10
+{ rq: 18385735707627814912 } hitcount:         10
+{ rq: 18385736532351977472 } hitcount:         10
+{ rq: 18385736532351976960 } hitcount:         10
+{ rq: 18385736532351976448 } hitcount:         11
+{ rq: 18385736532351975424 } hitcount:         12
+{ rq: 18385736532351975936 } hitcount:         12
+{ rq: 18385737356845350912 } hitcount:         40
+{ rq: 18385734885376885760 } hitcount:     358401
+{ rq: 18385734885376885248 } hitcount:     367567
+{ rq: 18385734885376884736 } hitcount:     375040
+
+Totals:
+    Hits: 1101220
+    Entries: 76
+    Dropped: 0

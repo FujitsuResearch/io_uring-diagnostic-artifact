@@ -1,0 +1,13 @@
+# event histogram
+#
+# trigger info: hist:keys=ctx,req:vals=hitcount:lat=common_timestamp.usecs-$ts0:sort=hitcount:size=131072:clock=global:onmatch(io_uring.io_uring_submit_req).uring_latency(ctx,req,$lat) [active]
+#
+
+{ ctx: 18395076436938530816, req: 18395076404455805952 } hitcount:     366771
+{ ctx: 18395076436938530816, req: 18395076404455808768 } hitcount:     366916
+{ ctx: 18395076436938530816, req: 18395076404455802624 } hitcount:     367321
+
+Totals:
+    Hits: 1101008
+    Entries: 3
+    Dropped: 0

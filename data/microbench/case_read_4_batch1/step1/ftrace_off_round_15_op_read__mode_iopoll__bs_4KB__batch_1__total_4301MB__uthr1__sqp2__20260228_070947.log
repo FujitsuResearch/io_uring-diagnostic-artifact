@@ -1,0 +1,52 @@
+[warn] no-progress detected (count=1, outstanding=1, budget_us=99, elapsed_ns=99614)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=85, elapsed_ns=85386)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=8, elapsed_ns=8220)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=16, elapsed_ns=16796)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=55, elapsed_ns=55389)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=52, elapsed_ns=52116)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=13, elapsed_ns=13321)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=7, elapsed_ns=7965)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=17, elapsed_ns=17041)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=53, elapsed_ns=53797)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=12, elapsed_ns=12135)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[warn] no-progress detected (count=1, outstanding=1, budget_us=14, elapsed_ns=14751)
+[info] cancel disabled (cancel_on_no_progress=OFF); will retry wait
+[mode=IOPOLL op=READ] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=4KB batch=1 total=4301MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 2 buffers registered (0.0 MB)
+[Latency tracking enabled: 2202114 IOs]
+[result] bytes=4509925376 time=6.816782 sec throughput=630.94 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101056
+  Average:   6.15
+  Min:       5.13
+  p50:       5.77
+  p90:       6.60
+  p95:       7.21
+  p99:       8.82
+  p99.9:     113.71
+  Max:       262.32
+
+=== Latency Histogram ===
+  <10us:      1096402 (99.6%)
+  <50us:        2564 (0.2%)
+  <100us:        687 (0.1%)
+  <200us:       1401 (0.1%)
+  <500us:          2 (0.0%)
+  <1ms:            0 (0.0%)
+  <2ms:            0 (0.0%)
+  <5ms:            0 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

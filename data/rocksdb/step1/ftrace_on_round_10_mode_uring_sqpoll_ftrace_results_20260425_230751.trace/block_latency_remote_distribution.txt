@@ -1,0 +1,68 @@
+# event histogram
+#
+# trigger info: hist:name=block_remote_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:    1007722
+{ lat: ~ 2^4  } hitcount:      31288
+{ lat: ~ 2^5  } hitcount:       1966
+{ lat: ~ 2^6  } hitcount:        124
+{ lat: ~ 2^7  } hitcount:         42
+{ lat: ~ 2^8  } hitcount:        238
+{ lat: ~ 2^9  } hitcount:         26
+{ lat: ~ 2^11 } hitcount:          8
+
+Totals:
+    Hits: 1041414
+    Entries: 8
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=block_remote_linear:keys=lat.buckets=10:vals=hitcount:sort=lat.buckets=10:size=2048 if lat<2000 [active]
+#
+
+{ lat: ~ 0-9 } hitcount:    1015004
+{ lat: ~ 10-19 } hitcount:      25208
+{ lat: ~ 20-29 } hitcount:        741
+{ lat: ~ 30-39 } hitcount:         69
+{ lat: ~ 40-49 } hitcount:         51
+{ lat: ~ 50-59 } hitcount:         25
+{ lat: ~ 60-69 } hitcount:          4
+{ lat: ~ 70-79 } hitcount:          3
+{ lat: ~ 80-89 } hitcount:          8
+{ lat: ~ 90-99 } hitcount:         14
+{ lat: ~ 100-109 } hitcount:         10
+{ lat: ~ 110-119 } hitcount:          4
+{ lat: ~ 120-129 } hitcount:          1
+{ lat: ~ 140-149 } hitcount:          2
+{ lat: ~ 150-159 } hitcount:          1
+{ lat: ~ 160-169 } hitcount:         24
+{ lat: ~ 170-179 } hitcount:         61
+{ lat: ~ 180-189 } hitcount:         32
+{ lat: ~ 190-199 } hitcount:         12
+{ lat: ~ 200-209 } hitcount:         20
+{ lat: ~ 210-219 } hitcount:         23
+{ lat: ~ 220-229 } hitcount:         37
+{ lat: ~ 230-239 } hitcount:         11
+{ lat: ~ 240-249 } hitcount:          7
+{ lat: ~ 250-259 } hitcount:          8
+{ lat: ~ 260-269 } hitcount:         16
+{ lat: ~ 270-279 } hitcount:          5
+{ lat: ~ 290-299 } hitcount:          1
+{ lat: ~ 300-309 } hitcount:          2
+{ lat: ~ 320-329 } hitcount:          2
+{ lat: ~ 1290-1299 } hitcount:          1
+{ lat: ~ 1330-1339 } hitcount:          1
+{ lat: ~ 1490-1499 } hitcount:          1
+{ lat: ~ 1520-1529 } hitcount:          1
+{ lat: ~ 1640-1649 } hitcount:          1
+{ lat: ~ 1700-1709 } hitcount:          1
+{ lat: ~ 1840-1849 } hitcount:          1
+{ lat: ~ 1950-1959 } hitcount:          1
+
+Totals:
+    Hits: 1041414
+    Entries: 38
+    Dropped: 0

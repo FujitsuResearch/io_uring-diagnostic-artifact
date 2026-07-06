@@ -1,0 +1,14 @@
+# event histogram
+#
+# trigger info: hist:keys=ctx,req:vals=hitcount:ts0=common_timestamp.usecs:sort=hitcount:size=131072:clock=global [active]
+#
+
+{ ctx: 18385734885019447296, req: 18385734885186061824 } hitcount:     254644
+{ ctx: 18385734885019447296, req: 18385734885186063360 } hitcount:     275203
+{ ctx: 18385734885019447296, req: 18385734885186063616 } hitcount:     282012
+{ ctx: 18385734885019447296, req: 18385734885186060288 } hitcount:     289149
+
+Totals:
+    Hits: 1101008
+    Entries: 4
+    Dropped: 0

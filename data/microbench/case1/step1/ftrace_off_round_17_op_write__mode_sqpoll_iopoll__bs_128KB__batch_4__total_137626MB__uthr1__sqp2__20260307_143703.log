@@ -1,0 +1,28 @@
+[mode=SQPOLL+IOPOLL op=WRITE] file=/dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED block=128KB batch=4 total=137626MB sq_poller_core=2 user_thread_core=1
+[config] link_timeout_us=0 wait_slice_us=1000000 cancel_on_no_progress=OFF
+[registered buffers] success: 8 buffers registered (1.0 MB)
+[Latency tracking enabled: 2202018 IOs]
+[result] bytes=144311320576 time=42.345131 sec throughput=3250.10 MiB/s
+
+=== Latency Statistics (usec) ===
+  Valid IOs: 1101008
+  Average:   115.09
+  Min:       28.67
+  p50:       80.86
+  p90:       217.07
+  p95:       296.46
+  p99:       514.84
+  p99.9:     848.76
+  Max:       4545.20
+
+=== Latency Histogram ===
+  <10us:           0 (0.0%)
+  <50us:      152371 (13.8%)
+  <100us:     509714 (46.3%)
+  <200us:     306470 (27.8%)
+  <500us:     120066 (10.9%)
+  <1ms:        11931 (1.1%)
+  <2ms:          431 (0.0%)
+  <5ms:           25 (0.0%)
+  <10ms:           0 (0.0%)
+  >=10ms:          0 (0.0%)

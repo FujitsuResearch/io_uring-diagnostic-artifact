@@ -1,0 +1,32 @@
+============================================================
+  Phase 2 Batch Sweep
+============================================================
+  systems           : default
+  batch_sizes       : 8
+  threads           : 1
+  value_sizes       : 4096B
+  batches/thread    : 100
+  repeats           : 1
+  total runs        : 1
+  shuffle           : yes (seed=13964)
+  affinity          : yes (base_cpu=1)
+  output            : results/rocksdb_wal_ftrace_bs16_th8_vs16k/ftrace_on_round_12_start_control_20260425_230932.csv
+  dry_run           : no
+
+  Fixed options     : sync=true (per batch), wal_bytes_per_sync=0,
+                      manual_wal_flush=false,
+                      disable_auto_compactions=true,
+                      write_buffer_size=4GB (prevents memtable flush)
+  WAL config        : db_path=/mnt/tmpfs_rocksdb/rocksdb_db_ctrl_s_r12, wal_dir=/mnt/rocksdb_wal/wal
+============================================================
+
+[  1/1] mode=default              batch= 8 threads= 1 value_size=  4096B repeat=1/1  ... OK  puts/s=258644  batches/s=32330  p50=26.0μs p90=30.0μs p95=32.0μs p99=38.4μs p999=163.1μs
+
+============================================================
+  Summary
+============================================================
+  Total runs : 1
+  Passed     : 1
+  Failed     : 0
+  Output     : results/rocksdb_wal_ftrace_bs16_th8_vs16k/ftrace_on_round_12_start_control_20260425_230932.csv
+============================================================

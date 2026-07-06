@@ -1,0 +1,42 @@
+# event histogram
+#
+# trigger info: hist:name=nvme_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:     995723
+{ lat: ~ 2^4  } hitcount:      37048
+{ lat: ~ 2^5  } hitcount:       8767
+{ lat: ~ 2^6  } hitcount:        142
+{ lat: ~ 2^7  } hitcount:         11
+{ lat: ~ 2^8  } hitcount:          5
+
+Totals:
+    Hits: 1041696
+    Entries: 6
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=nvme_linear:keys=lat.buckets=10:vals=hitcount:sort=lat.buckets=10:size=2048 if lat<2000 [active]
+#
+
+{ lat: ~ 0-9 } hitcount:    1004557
+{ lat: ~ 10-19 } hitcount:      30789
+{ lat: ~ 20-29 } hitcount:       6100
+{ lat: ~ 30-39 } hitcount:        147
+{ lat: ~ 40-49 } hitcount:         68
+{ lat: ~ 50-59 } hitcount:         17
+{ lat: ~ 60-69 } hitcount:          2
+{ lat: ~ 70-79 } hitcount:          1
+{ lat: ~ 90-99 } hitcount:          3
+{ lat: ~ 100-109 } hitcount:          6
+{ lat: ~ 110-119 } hitcount:          1
+{ lat: ~ 180-189 } hitcount:          2
+{ lat: ~ 190-199 } hitcount:          2
+{ lat: ~ 240-249 } hitcount:          1
+
+Totals:
+    Hits: 1041696
+    Entries: 14
+    Dropped: 0

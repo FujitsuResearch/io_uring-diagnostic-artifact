@@ -1,0 +1,80 @@
+# event histogram
+#
+# trigger info: hist:name=nvme_log2:keys=lat.log2:vals=hitcount:sort=lat.log2:size=2048 [active]
+#
+
+{ lat: ~ 2^3  } hitcount:     113851
+{ lat: ~ 2^4  } hitcount:     448076
+{ lat: ~ 2^5  } hitcount:     463724
+{ lat: ~ 2^6  } hitcount:      25747
+{ lat: ~ 2^7  } hitcount:        215
+{ lat: ~ 2^9  } hitcount:          1
+
+Totals:
+    Hits: 1051614
+    Entries: 6
+    Dropped: 0
+
+
+# event histogram
+#
+# trigger info: hist:name=nvme_linear:keys=lat.buckets=2:vals=hitcount:sort=lat.buckets=2:size=2048 if lat<500 [active]
+#
+
+{ lat: ~ 4-5 } hitcount:        306
+{ lat: ~ 6-7 } hitcount:      51284
+{ lat: ~ 8-9 } hitcount:     120964
+{ lat: ~ 10-11 } hitcount:      80936
+{ lat: ~ 12-13 } hitcount:     100240
+{ lat: ~ 14-15 } hitcount:     129996
+{ lat: ~ 16-17 } hitcount:     160793
+{ lat: ~ 18-19 } hitcount:     130097
+{ lat: ~ 20-21 } hitcount:      78452
+{ lat: ~ 22-23 } hitcount:      50012
+{ lat: ~ 24-25 } hitcount:      51948
+{ lat: ~ 26-27 } hitcount:      28232
+{ lat: ~ 28-29 } hitcount:      18177
+{ lat: ~ 30-31 } hitcount:      16801
+{ lat: ~ 32-33 } hitcount:      12930
+{ lat: ~ 34-35 } hitcount:       6817
+{ lat: ~ 36-37 } hitcount:       4380
+{ lat: ~ 38-39 } hitcount:       3297
+{ lat: ~ 40-41 } hitcount:       2074
+{ lat: ~ 42-43 } hitcount:       1316
+{ lat: ~ 44-45 } hitcount:        816
+{ lat: ~ 46-47 } hitcount:        471
+{ lat: ~ 48-49 } hitcount:        327
+{ lat: ~ 50-51 } hitcount:        233
+{ lat: ~ 52-53 } hitcount:        120
+{ lat: ~ 54-55 } hitcount:        105
+{ lat: ~ 56-57 } hitcount:         81
+{ lat: ~ 58-59 } hitcount:         72
+{ lat: ~ 60-61 } hitcount:         52
+{ lat: ~ 62-63 } hitcount:         47
+{ lat: ~ 64-65 } hitcount:         42
+{ lat: ~ 66-67 } hitcount:         31
+{ lat: ~ 68-69 } hitcount:         14
+{ lat: ~ 70-71 } hitcount:         22
+{ lat: ~ 72-73 } hitcount:         15
+{ lat: ~ 74-75 } hitcount:         23
+{ lat: ~ 76-77 } hitcount:         17
+{ lat: ~ 78-79 } hitcount:         14
+{ lat: ~ 80-81 } hitcount:          8
+{ lat: ~ 82-83 } hitcount:         11
+{ lat: ~ 84-85 } hitcount:          4
+{ lat: ~ 86-87 } hitcount:          3
+{ lat: ~ 88-89 } hitcount:         10
+{ lat: ~ 90-91 } hitcount:          6
+{ lat: ~ 92-93 } hitcount:          4
+{ lat: ~ 94-95 } hitcount:          3
+{ lat: ~ 96-97 } hitcount:          1
+{ lat: ~ 98-99 } hitcount:          5
+{ lat: ~ 100-101 } hitcount:          2
+{ lat: ~ 102-103 } hitcount:          1
+{ lat: ~ 122-123 } hitcount:          2
+{ lat: ~ 270-271 } hitcount:          1
+
+Totals:
+    Hits: 1051615
+    Entries: 52
+    Dropped: 0

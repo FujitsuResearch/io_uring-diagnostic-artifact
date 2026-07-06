@@ -1,0 +1,7 @@
+# Hardware and OS environment used in the experiments
+# (fill in or verify against actual experimental machine)
+
+OS:       Ubuntu 24.04.4 LTS
+Kernel:   6.8.0-100-generic
+CPU:      2 × Intel Xeon Platinum 8558 (see §D)
+NVMe SSD: Solidigm D7-P5520 / Intel SSDPF2KX038T1 (see §D)

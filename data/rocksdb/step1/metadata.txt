@@ -1,0 +1,24 @@
+Experiment Metadata: run_sweep_rocksdb_wal_ftrace.sh
+=====================================================
+Binary:            ./phase2_batch_main
+Device:            /dev/disk/by-id/nvme-INTEL_SSDPF2KX038T1_SANITIZED
+WAL directory:     /mnt/rocksdb_wal/wal
+DB path (tmpfs):   /mnt/tmpfs_rocksdb/rocksdb_db
+
+Fixed condition:   batch_size=16, threads=8, value_size=16384B (16 KB)
+Modes:             uring, uring_iopoll, uring_sqpoll, uring_sqpoll_iopoll
+sync:              false (wo.sync=false — async WAL, typical production default)
+Batches/thread:    2000
+sqpoll CPU:        24
+Affinity base:     1
+Base seed:         2000
+Rounds:            20 (alternating ftrace off/on per round)
+
+Purpose:           Step-1 layer-support analysis for sweep_20260424_220153
+                   Condition selected: bs=16, th=8, vs=16KB
+                   Step-0 result:      one-vs-all, fast-dominant({uring_sqpoll_iopoll})
+                   Phi=0.1114, DeltaPhi=0.0531, |U0|=27
+
+Timestamp:         Sat Apr 25 22:50:07 JST 2026
+Host:              SANITIZED
+Kernel:            6.8.0-100-generic

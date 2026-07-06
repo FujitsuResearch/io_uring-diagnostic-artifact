@@ -1,0 +1,22 @@
+# python 
+__pycache__/
+*.pyc
+
+# latex
+*.tex
+
+# local environment (device paths etc.) — do not commit
+src/microbench/sweep/env.local
+src/rocksdb/sweep/env.local
+
+# c/c++
+*.o
+*.so
+
+analysis
+bak
+figures/output_named
+figures/output
+
+# auto-generated intermediate outputs from diagnostic runs / sensitivity sweeps
+src/diagnostic_protocol/intermediate/

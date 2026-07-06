@@ -1,0 +1,61 @@
+# event histogram
+#
+# trigger info: hist:keys=rq:vals=hitcount:ts0=common_timestamp.usecs:sort=hitcount:size=131072:clock=global [active]
+#
+
+{ rq: 18385734885408705024 } hitcount:          1
+{ rq: 18385734885408707072 } hitcount:          1
+{ rq: 18385734885408709120 } hitcount:          1
+{ rq: 18385734885408706560 } hitcount:          1
+{ rq: 18385734885408710144 } hitcount:          1
+{ rq: 18385737356869501440 } hitcount:          1
+{ rq: 18385734885379540992 } hitcount:          1
+{ rq: 18385734885408709632 } hitcount:          1
+{ rq: 18385734885408707584 } hitcount:          1
+{ rq: 18385735707620610048 } hitcount:          1
+{ rq: 18385734885408706048 } hitcount:          1
+{ rq: 18385734885415748096 } hitcount:          1
+{ rq: 18385734885408705536 } hitcount:          1
+{ rq: 18385734885415748608 } hitcount:          1
+{ rq: 18385735707607404032 } hitcount:          1
+{ rq: 18385734885379540480 } hitcount:          1
+{ rq: 18385735707607404544 } hitcount:          1
+{ rq: 18385735707622014976 } hitcount:          1
+{ rq: 18385734885408708608 } hitcount:          1
+{ rq: 18385734885408708096 } hitcount:          1
+{ rq: 18385734885415749120 } hitcount:          1
+{ rq: 18385734885408702976 } hitcount:          2
+{ rq: 18385734885408703488 } hitcount:          2
+{ rq: 18385735707607403520 } hitcount:          2
+{ rq: 18385735707607403008 } hitcount:          2
+{ rq: 18385737356869500928 } hitcount:          2
+{ rq: 18385735707607401984 } hitcount:          2
+{ rq: 18385735707607401472 } hitcount:          2
+{ rq: 18385735707607400960 } hitcount:          2
+{ rq: 18385734885415747584 } hitcount:          2
+{ rq: 18385735707607402496 } hitcount:          2
+{ rq: 18385734885408704512 } hitcount:          2
+{ rq: 18385735707607400448 } hitcount:          2
+{ rq: 18385734885408704000 } hitcount:          2
+{ rq: 18385734885379145728 } hitcount:          3
+{ rq: 18385735707607990272 } hitcount:          4
+{ rq: 18385734885379539968 } hitcount:          5
+{ rq: 18385734885379539456 } hitcount:          6
+{ rq: 18385734885408702464 } hitcount:          6
+{ rq: 18385735707620609536 } hitcount:         10
+{ rq: 18385735707620609024 } hitcount:         10
+{ rq: 18385735707620608512 } hitcount:         10
+{ rq: 18385735707620608000 } hitcount:         10
+{ rq: 18385735707620606976 } hitcount:         11
+{ rq: 18385735707620606464 } hitcount:         11
+{ rq: 18385735707620607488 } hitcount:         11
+{ rq: 18385735707620605952 } hitcount:         12
+{ rq: 18385734885379538944 } hitcount:         37
+{ rq: 18385734885376197632 } hitcount:     357988
+{ rq: 18385734885376197120 } hitcount:     367555
+{ rq: 18385734885376196608 } hitcount:     375465
+
+Totals:
+    Hits: 1101201
+    Entries: 51
+    Dropped: 0
